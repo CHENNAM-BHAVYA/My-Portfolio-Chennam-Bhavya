@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#0f172a"/>
+  <rect x="70" y="45" width="500" height="270" rx="24" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
+  <path d="M130 230 C215 95, 420 95, 510 230" fill="none" stroke="#2563EB" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="180" cy="160" r="32" fill="#38BDF8"/>
+  <circle cx="445" cy="150" r="24" fill="#e5eefb"/>
+  <text x="320" y="290" text-anchor="middle" fill="#38BDF8" font-family="Arial, Helvetica, sans-serif" font-size="24">Analytics Dashboard</text>
+</svg>
